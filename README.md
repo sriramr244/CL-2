@@ -19,7 +19,7 @@ store_csv(dir_name, file_name)
 plot(dir_name)
 ```
 - To create the inputs, define a function and pass it as input while creating the flight simulator object.
-For example to give elevator input of 2 second step input between at t+15 seconds define the following function 
+For example to give elevator input of 2 second step input from t+15 seconds define the following function 
 ```
 def elevator_step(t):
     if t>15 and t<17:
